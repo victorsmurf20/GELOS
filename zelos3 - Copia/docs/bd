@@ -99,3 +99,11 @@ VALUES
 
 -- Verificar os dados inseridos
 SELECT * FROM pool;
+
+select * from usuarios;
+
+UPDATE usuarios
+SET funcao = 'admin'
+WHERE id = 2;
+
+select * from chamados;
